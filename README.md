@@ -78,7 +78,7 @@ artigo-infra-hw/
 │   └── gerar_graficos.py
 │
 └── artigo/
-    └── coloque_o_pdf_final_aqui.txt
+    └── Impacto do Tamanho de Bloco no Desempenho de SSDs e HDs Utilizando a Ferramenta fio.pdf
 ```
 
 ## Como reproduzir os resultados
